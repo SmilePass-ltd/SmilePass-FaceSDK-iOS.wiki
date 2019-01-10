@@ -2,13 +2,13 @@
 
 ### Issue by adding SmilePassFaceDetector SDK manually
 
-The recommended way of using `SmilePassFaceDetector` SDK is through _cocoapods_, but if you are adding this framework manually there may be chances you will get below error
+The recommended way of using `SmilePassFaceDetector` SDK is through _cocoapods_, but if you are adding this framework manually there is a chance you will see the error below:
 
     `dyld: Library not loaded: @rpath/SmilePassFaceDetector.framework/SmilePassFaceDetector
         Referenced from: /Users/......
         Reason: image not found`
 
-Reasons - 
+Solutions - 
 
 - Make sure you have added `SmilePassFaceDetector.framework` in embedded binaries of your target's settings.
 - Add all frameworks which are used in Google Vision in your project.

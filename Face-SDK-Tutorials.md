@@ -5,7 +5,7 @@ You can create an object of `SmilePassFaceDetector` like this :
 
     let faceDetector = SmilePassFaceDetector(accessKey: "API_KEY", withCameraDelegate: self)
 
-here the initializers method will take `accessKey` as parameter to validate API key. You also need to confirm `SmilePassFaceDetectorDelegate`
+Here the initializers method will take `accessKey` as a parameter to validate the API key. You also need to confirm `SmilePassFaceDetectorDelegate`
 
 After creating the object of `SmilePassFaceDetector` you need to present the Camera to automatically capture selfie like this 
 
@@ -15,4 +15,4 @@ After creating the object of `SmilePassFaceDetector` you need to present the Cam
             }
     })
 
-the above method will take 2 parameters. One is the object of `UIViewController` on which you need to present the camera and another one is the object of `SmilePassFaceDetectorConfig`
+The above method will take 2 parameters. One is the object of `UIViewController` on which you need to present the camera and another one is the object of `SmilePassFaceDetectorConfig`

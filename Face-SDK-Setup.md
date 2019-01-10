@@ -1,16 +1,16 @@
 # Get Started
 
-This guide is a quick start to add SmilePass biometric verification to Xcode Project.
+This guide is a quick start to add SmilePass biometric verification to an Xcode Project.
 
 # Prerequisites
 
 **SmilePass API key**
 
-Your application needs an API key to access the features of SmilePass SDK. You can use it with any of your applications that use SmilePass Mobile SDKs and External APIs. It supports an unlimited number of users. To get API KEY, [Contact](https://smile-pass.com/contact) SmilePass
+Your application needs an API key to access the features of SmilePass SDK. You can use it with any of your applications that use SmilePass Mobile SDKs and External APIs. It supports an unlimited number of users. To get an API key, [Contact](https://smile-pass.com/contact) SmilePass
 
 # Add SmilePass to your application
 
-There are 2 ways for setting up SmilePass SDK in your project -
+There are 2 ways to set up the SmilePass SDK in your project -
 
 **CocoaPods**
 
@@ -30,4 +30,4 @@ There are 2 ways for setting up SmilePass SDK in your project -
 
 3. Make sure `SmilePassFaceDetector.framework` is added into _Embedded binaries_ in your target's settings.
 
-4. `SmilePassFaceDetector.framework` is using [Google Vision](https://github.com/googlesamples/ios-vision) for detecting face, so in case if your are adding this framework manually, make sure all the frameworks of Google Vision are also added in your project (either manually or through cocoapods).
+4. `SmilePassFaceDetector.framework` is using [Google Vision](https://github.com/googlesamples/ios-vision) for detecting face, so if you are adding this framework manually, make sure all of the Google Vision frameworks are also added in your project (either manually or through cocoapods).
