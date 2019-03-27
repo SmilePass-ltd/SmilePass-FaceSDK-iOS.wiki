@@ -32,6 +32,16 @@ The above method will take 2 parameters. One is the object of `UIViewController`
 
 `numOfLivenessActionsToRandomize` this variable is used for defining the number of liveness actions which you want to be performed by the user. This variable is used only when you pass `randomizationOption` as `fromGivenNumber`
 
+`baseURL` this variable is used for defining the server URL. If you want to set server base URL of different environment i.e. demo server during development time. The default server URL is the production URL.
+
+For example, to use our demo server, you can pass `baseURL` as follows-
+
+    config.baseURL = "https://api-demo.smile-pass.com"
+
+Where, https://api-demo.smile-pass.com is the SmilePass demo server URL.
+
+To get API Key of demo server, contact [SmilePass](https://smile-pass.com/contact)
+
 # Configurations
 Face SDK can be customized according to the needs of different requirements. The camera experience can be configured with the following options-
 
