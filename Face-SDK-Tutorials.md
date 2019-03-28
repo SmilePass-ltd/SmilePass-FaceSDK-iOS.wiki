@@ -32,7 +32,7 @@ The above method will take 2 parameters. One is the object of `UIViewController`
 
 `numOfLivenessActionsToRandomize` this variable is used for defining the number of liveness actions which you want to be performed by the user. This variable is used only when you pass `randomizationOption` as `fromGivenNumber`
 
-`baseURL` this variable is used for defining the server URL. If you want to set server base URL of different environment i.e. demo server during development time. The default server URL is the production URL.
+`baseURL` this variable is used for defining the server URL, if you want to set server base URL of different environment, e.g. demo server during development time. The default server URL is the production URL.
 
 For example, to use our demo server, you can pass `baseURL` as follows-
 
